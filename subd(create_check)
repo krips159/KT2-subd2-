@@ -1,0 +1,20 @@
+Создание ролей:
+
+CREATE USER 'rl_client'@'127.0.0.1' IDENTIFIED BY '1';
+GRANT ALL PRIVILEGES ON `roles`.* TO 'client';
+CREATE USER 'rl_manager_clients'@'127.0.0.1' IDENTIFIED BY '2';
+GRANT ALL PRIVILEGES ON `roles`.* TO 'manager_clients';
+CREATE USER 'rl_manager_tour'@'127.0.0.1' IDENTIFIED BY '3';
+GRANT ALL PRIVILEGES ON `roles`.* TO 'manager_tour';
+CREATE USER 'rl_admin'@'127.0.0.1' IDENTIFIED BY '4';
+GRANT ALL PRIVILEGES ON `roles`.* TO 'admin';
+CREATE USER 'rl_guest'@'127.0.0.1' IDENTIFIED BY '5';
+GRANT ALL PRIVILEGES ON `roles`.* TO 'guest';
+
+Проверка:
+
+SHOW GRANTS FOR 'rl_client'@'127.0.0.1';
+SHOW GRANTS FOR 'rl_manager_clients'@'127.0.0.1';
+SHOW GRANTS FOR 'rl_manager_tour'@'127.0.0.1';
+SHOW GRANTS FOR 'rl_admin'@'127.0.0.1';
+SHOW GRANTS FOR 'rl_guest'@'127.0.0.1';
